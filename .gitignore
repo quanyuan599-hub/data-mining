@@ -1,0 +1,28 @@
+﻿# Local portable Git tool
+.tools/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment/secrets
+.env
+*.env
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large/generated data outputs
+outputs/
+output/
+results/
+figures/
+*.tmp
